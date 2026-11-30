@@ -1,8 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import ReactMarkdown from 'react-markdown';
-import remarkGfm from 'remark-gfm';
+import MessageMarkdown from './MessageMarkdown';
 
 type Props = {
   text: string;
@@ -55,7 +54,7 @@ export default function TypingMessage({ text, onComplete, onProgress }: Props) {
     {/* Announce the answer once, not every character of the animation. */}
     <span className="sr-only">{text}</span>
     <div aria-hidden="true" className="min-h-6 break-words">
-      <ReactMarkdown remarkPlugins={[remarkGfm]} components={{ a: ({ children }) => <span>{children}</span> }}>{visibleText}</ReactMarkdown>
+      <MessageMarkdown text={visibleText} interactive={false} />
     </div>
   </>;
 }

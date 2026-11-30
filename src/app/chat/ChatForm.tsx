@@ -5,8 +5,7 @@ import { handleSubmit } from './actions';
 import { useCallback, useEffect, useRef, useState } from "react";
 import TypingMessage from './TypingMessage';
 import { MAX_HISTORY_MESSAGES, type ChatTurn } from '../../../components/chat/history';
-import ReactMarkdown from 'react-markdown';
-import remarkGfm from 'remark-gfm';
+import MessageMarkdown from './MessageMarkdown';
 import React from 'react';
 import Lottie from 'lottie-react';
 import animationData from '../../assets/lottie/dotsLoadingEdit.json';
@@ -106,9 +105,7 @@ export default function ChatForm() {
               {msg.from === 'bot' && index === typingIndex ? (
                 <TypingMessage text={msg.text} onComplete={finishTyping} onProgress={scrollToBottom} />
               ) : msg.from === 'bot' ? (
-                <ReactMarkdown remarkPlugins={[remarkGfm]}>
-                  {msg.text}
-                </ReactMarkdown>
+                <MessageMarkdown text={msg.text} />
               ) : (
                 <p>{msg.text}</p>
               )}

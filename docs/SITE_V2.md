@@ -97,6 +97,29 @@ A atualização do site depende da integração e das configurações de deploy 
 
 ## Configuração do assistente
 
+### Reativação solicitada — 30/11/2026
+
+- O chat volta a aparecer na abertura por padrão, com histórico curto e animação existentes. A consulta ao provedor também fica habilitada por padrão.
+- `PORTFOLIO_CHAT_ENABLED=false` permite ocultar o chat e bloquear consultas em produção; `true` ou ausência da variável mantém o recurso ativo. Esta regra substitui a configuração anterior de ativação explícita.
+- A chave permanece exclusivamente em `CODE`, no servidor. Reativar a interface não confirma disponibilidade, quota ou validade da chave no provedor.
+- Mudança preparada localmente; não implica publicação nem alteração das variáveis da Vercel.
+
+### Base profissional revisada — 22/10/2026
+
+- O assistente utiliza diretamente `content/projects.json`, a mesma fonte da seção de projetos, e `components/chat/curriculo.json` para perfil, vínculos, formação, idiomas e contatos. Não faz leitura do PDF nem consulta às lojas em tempo real.
+- A base foi conferida com o PDF público revisado e os textos do site. Inclui Indaiatuba/SP, cerca de três anos de experiência, disponibilidade para oportunidades, término dos vínculos informados, trajetória em design e o WhatsApp aprovado.
+- Casa Sol Outdoor continua disponível nas respostas sobre projetos, sem data inventada, mas não é apresentada como vínculo empregatício ou conteúdo do PDF atual. Inglês permanece em estudo, sem nível ou fluência confirmados; graduação sem previsão de conclusão informada.
+- As instruções distinguem implementação de design/UX, consumo de API de autoria do back-end, resultados de equipe de autoria individual e testes A/B de ganhos comerciais comprovados. React/Next.js/TypeScript permanecem como experiência complementar em duas páginas institucionais, não como tecnologias das lojas Shopify.
+- Tom, histórico curto, visual e animação preservados. Não houve mudança de modelo, credenciais ou ativação do chat em produção.
+- `node scripts/test-chat.mjs` verifica o contexto e o histórico enviados, com HTTP simulado. Esses testes não demonstram a qualidade das respostas reais do Gemini. `node scripts/test-portfolio-content.mjs` também confere localização, disponibilidade e WhatsApp entre site e base. Validar respostas reais em uma rodada separada antes de reativar o assistente.
+
 O servidor usa a variável `CODE`. O modelo pode ser definido por `GEMINI_MODEL`; sem essa variável, utiliza o padrão do código. Arquivos `.env` e chaves não devem ser enviados ao repositório.
 
 O limite de requisições atual é mantido em memória por instância; ele não constitui um limite global distribuído na hospedagem serverless.
+
+### Site V2.5 — chat reativado e currículo atualizado — 30/11/2026
+
+- Publicação autorizada pelo usuário, reunindo a reativação do chat, a base profissional revisada e o PDF `curriculo-tone-revetler-classico.pdf` no endereço de download existente.
+- Os contatos mostram seus endereços completos. Um renderizador compartilhado preserva esse formato durante a animação e na resposta final, mesmo quando o modelo produz um link com rótulo. Os endereços permanecem clicáveis após a animação.
+- Testes de links, histórico, contexto profissional, configuração do assistente e integridade do currículo aprovados. Esses testes usam respostas simuladas e não comprovam disponibilidade do Gemini.
+- Para reverter esta atualização, reverter o commit identificado como `Site V2.5` e publicar a reversão, sem reescrever o histórico.

@@ -2,7 +2,7 @@ import ChatInterface from "../src/app/chat/ChatInterface";
 import InitialContent from "./initial/InitalContent";
 
 export default function Initial({ previewChat = false }: { previewChat?: boolean }) {
-  const showChat = process.env.PORTFOLIO_CHAT_ENABLED === "true"
+  const showChat = process.env.PORTFOLIO_CHAT_ENABLED !== "false"
     || (process.env.NODE_ENV === "development" && previewChat);
 
   return (

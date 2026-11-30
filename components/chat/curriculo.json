@@ -1,10 +1,14 @@
 {
   "nome": "Tone Revetler Miranda Junior, desenvolvedor web com atuação em front-end, Shopify e e-commerce",
+  "localizacao": "Indaiatuba, SP, Brasil",
+  "resumo": "Cerca de três anos de experiência na construção e evolução de lojas Shopify. Atuação em equipe e como único desenvolvedor, com implementação de interfaces a partir do Figma, organização de temas e conteúdo, desempenho e testes A/B. A trajetória começou no design gráfico, antes da atuação em desenvolvimento.",
+  "disponibilidade": "Disponível para oportunidades profissionais em desenvolvimento web. O objetivo do portfólio é apresentar a experiência para oportunidades de emprego, não vender serviços. Shopify é uma especialidade, não uma restrição exclusiva às vagas consideradas.",
+  "situacaoProfissional": "O vínculo informado com a Inflow Sofá terminou em 09/2026 e o vínculo com o grupo Ecoflame Garden, Sofá na Caixa e Little Duck terminou em 09/2025. Não há vínculo profissional atual informado. O cargo mais recente informado foi Desenvolvedor Web Pleno, na Inflow Sofá.",
   "experiencia": [
     "Desenvolvedor Web Pleno em Inflow Sofá, 09/2025 - 09/2026. Reconstruí o tema da Inflow Sofá a partir de um tema-base, como único desenvolvedor. Após a reformulação e ajustes, a loja passou a obter aprovação nos Core Web Vitals em mobile e desktop, acompanhados no PageSpeed Insights. Estruturei conteúdo dinâmico com metafields e metaobjetos e consolidei templates de produto e coleção, facilitando a manutenção e os testes de templates no mesmo tema. Desenvolvi variações e configurei testes A/B de páginas e componentes, incluindo uma nova home e um botão de compra rápida fixo. Participei das reuniões de análise com design e gestão. Implementei todo o front-end da nova loja Inflow Kids a partir do Figma, com Liquid, JavaScript, HTML e CSS, além de configurações técnicas de pixels, scripts e SEO. Integrei a consulta de frete por CEP na página do produto, com requisição POST a uma API existente.",
     "Desenvolvedor Web / Front-end | Empresas do mesmo grupo em Ecoflame Garden · Sofá na Caixa · Little Duck, 11/2023 - 09/2025. Iniciei na Ecoflame Garden e, com a criação do Sofá na Caixa, participei, em equipe, do desenvolvimento e lançamento da loja, implementando interfaces e funcionalidades e colaborando em reformulações, otimização de front-end e SEO. Participei da reformulação do front-end da Ecoflame Garden e realizei manutenção na loja Shopify Little Duck. Desenvolvi o front-end e o layout de etiquetas de um sistema interno de identificação de módulos de sofá para estoque e produção, com HTML, CSS e JavaScript.",
-    "EBF Capacetes · Designer Gráfico · 04/2023 - 11/2023",
-    "Bureau de Comunicação · Designer Gráfico/Projetista · 06/2022 - 04/2023"
+    "EBF Capacetes · Designer Gráfico · 04/2023 - 11/2023. Criação de layouts para capacetes e mockups 3D e preparação de adesivos para produção.",
+    "Bureau de Comunicação · Designer Gráfico/Projetista · 06/2022 - 04/2023. Comunicação visual, fachadas e peças em acrílico, com preparação de arquivos para produção e acompanhamento da aprovação com clientes."
   ],
   "habilidades": [
     "Shopify, Liquid, JavaScript, HTML e CSS",
@@ -21,6 +25,7 @@
   "idiomas": "Inglês em estudo na Fluency Academy; nível de proficiência não informado",
   "contatos": [
     "E-mail: mirandatone@outlook.com",
+    "WhatsApp: https://wa.me/5519981135074",
     "LinkedIn: https://www.linkedin.com/in/tone-revetler-506163188/",
     "GitHub: https://github.com/ToneRevetler",
     "Portfólio: https://www.tonerevetler.com.br/",
@@ -31,8 +36,15 @@
     "Sistema interno de identificação de módulos de sofá para estoque e produção: front-end e layout de etiquetas com HTML, CSS e JavaScript"
   ],
   "limites": [
+    "Inglês apenas em estudo na Fluency Academy: sem nível formal, fluência ou capacidade de participar de entrevistas e reuniões em inglês confirmados. O idioma usado pelo assistente não comprova a proficiência de Tone",
+    "Graduação em andamento desde 2023; previsão de conclusão não informada",
+    "Modalidade de trabalho, tipo de contrato, pretensão salarial e data de início não informados; não prometer disponibilidade imediata nem restringir oportunidades a trabalho remoto",
+    "Atuação comprovada em front-end; não atribuir experiência full-stack, criação de back-end ou senioridade sênior",
+    "Next.js, React e TypeScript foram utilizados em duas páginas institucionais profissionais, sem nomes ou datas informados; não atribuir essas tecnologias às lojas Shopify sem confirmação",
+    "Casa Sol Outdoor é um projeto freelance apresentado no portfólio, deliberadamente fora do currículo em PDF atual. Pode ser explicado como projeto, mas não como vínculo empregatício nem como seção do PDF",
     "Reconstrução do tema da Inflow a partir de um tema-base existente; não autoria do design/UX",
     "Aprovação de Core Web Vitals em mobile e desktop relatada a partir do PageSpeed Insights; sem valores históricos de antes/depois fornecidos",
+    "Os resultados e capturas das lojas não garantem o desempenho ou a aparência atual. As lojas podem ter sido alteradas após a participação de Tone; o assistente não verifica as lojas em tempo real",
     "Sem ganhos de conversão, significância estatística ou métricas comerciais confirmados",
     "Data do freelance Casa Sol Outdoor não informada; nome da ferramenta de testes A/B não confirmado"
   ]
